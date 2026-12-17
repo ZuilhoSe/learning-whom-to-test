@@ -1,5 +1,7 @@
 # Learning whom to test
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25343234.svg)](https://doi.org/10.5281/zenodo.25343234)
+
 Code, aggregated data, trained policies and results for the article
 
 > Z. Rodrigues Castro Segundo, I. Ferreira de Almeida, F. Codeço Coelho. *Learning whom to test: reinforcement learning with patient-specific credit assignment for arbovirus surveillance* (manuscript under submission).
@@ -69,4 +71,4 @@ Wellcome Trust (grant 226088/Z/22/Z), through the Mosqlimate project.
 
 ## Citation
 
-See `CITATION.cff`, or cite the archived version through its DOI (Zenodo).
+Cite the version of record archived at Zenodo: https://doi.org/10.5281/zenodo.25343234 (all versions: https://doi.org/10.5281/zenodo.25343233). See also `CITATION.cff`.
