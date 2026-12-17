@@ -1,0 +1,6 @@
+teste,casos,valor_2o_exame,posterior_max_mediana,posterior_max_p99,frac_parar_melhor,ganho_max_por_caso
+teste_rio,6202,2.17,0.522,0.7,0.004,2.67
+teste_recife_2016_sup,6136,2.1,0.537,0.72,0.0062,2.87
+teste_recife_2021_sup,6136,2.1,0.539,0.714,0.0055,2.31
+teste_recife_2016,6202,2.17,0.655,0.875,0.1682,5.29
+teste_recife_2021,6202,2.17,0.656,0.862,0.1608,5.63

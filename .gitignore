@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+# arquivos brutos com endereço ou dados individuais: nunca versionar
+*.gpkg
+results/recife/raw/
+results/recife/notificacoes_geocodificadas.csv.gz
+results/confusion_maps/
+results/epidemic_maps/

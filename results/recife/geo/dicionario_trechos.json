@@ -1,0 +1,79 @@
+{
+	"metadados": {
+		"cabecalho": {
+			"titulo": "Área urbana",
+			"descricao": "Este conjunto descreve dados sobre a área espacial da cidade do Recife, incluindo dados sobre divisões do espaço físico da cidade",
+			"categoria_vcge": "http://vocab.e.gov.br/2011/03/vcge#governo-municipal",
+			"fonte_dados": "http://dados.recife.pe.gov.br",
+			"licenca": "Open Database License (ODbL)",
+			"responsavel_dados": "Secretaria de Infraestrutura e Serviços Urbanos",
+			"responsavel_disponibilizar": "EMPREL",
+			"frequencia_atualizacao": "Anual",
+			"endereco_dataset": "http://dados.recife.pe.gov.br/dataset/area-urbana",
+			"status": "ativo",
+			"endereco_dataset_substituto": "",
+			"granularidade": "Dados sobre as áreas urbanas",
+			"etiquetas": "Bairro, face de quadra, quadra, lote, parques, praças, área verde"
+		},
+		"recursos": [
+			{ 
+				"identificador": "http://dados.recife.pe.gov.br/dataset/area-urbana/resource/18f16fda-32e2-4fe9-a5ab-0e7852258400",
+				"titulo": "Trechos de Logradouros",
+				"formato": "Json",
+				"descricao": "Identifica os trechos de logradouros que compõem os respectivos logradouros do Recife"
+			}
+		],
+		"campos": [
+			{
+				"codigo": "logradouro_codigo",
+				"descricao": "Código do Logradouro que identifica as Vias de Circulação do espaço urbano do Recife",
+				"tipo": "Num",
+				"tamanho": 16,
+				"valores_permitidos": ""
+			},
+			{
+				"codigo": "logradouro_nome",
+				"descricao": "Nome do Logradouro (com formato maiúsculo) que identifica as Vias de Circulação do espaço urbano do Recife",
+				"tipo": "Char",
+				"tamanho": 120,
+				"valores_permitidos": ""
+			},
+			{
+				"codigo": "logradouro_nomeoficial",
+				"descricao": "Nome Oficial (de acordo com a Lei que o sancionou) do Logradouro que identifica as Vias de Circulação do espaço urbano do Recife",
+				"tipo": "Char",
+				"tamanho": 120,
+				"valores_permitidos": ""
+			},
+			{
+				"codigo": "logradouro_nomeResumido",
+				"descricao": "Nome Resumido do Logradouro que identifica as Vias de Circulação do espaço urbano do Recife",
+				"tipo": "Char",
+				"tamanho": 50,
+				"valores_permitidos": ""
+			},
+			{
+				"codigo": "Indicador_Pavimentacao",
+				"descricao": "Flag Indicador do Serviço Público de Infraestrutura de Pavimentação",
+				"tipo": "Char",
+				"tamanho": 1,
+				"valores_permitidos": "X - Não definida, P - Via Parcialmente Pavimentada, S - Via Pavimentada, N - Via Não Pavimentada"
+			},
+			{
+				"codigo": "descricao_Indicador_Pav",
+				"descricao": "Descrição do Indicador do Serviço Público de Infraestrutura de Pavimentação",
+				"tipo": "Char",
+				"tamanho": 1,
+				"valores_permitidos": "X - Não definida, P - Via Parcialmente Pavimentada, S - Via Pavimentada, N - Via Não Pavimentada"
+			},
+			{
+				"codigo": "geometry",
+				"descricao": "Dados Geométricos dos Trechos de Logradouros",
+				"tipo": "Json",
+				"tamanho": null,
+				"valores_permitidos": ""
+			}
+			
+		]
+	}
+}

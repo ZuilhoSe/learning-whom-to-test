@@ -1,0 +1,134 @@
+
+=== Recife 2016 ===
+                  braco  n_treino  n_episodios     media  media_lo  media_hi       iqm    iqm_lo    iqm_hi  desvio_seeds    metrica
+               clinical         1           30  -491.467  -504.933  -478.400  -487.750  -503.500  -474.750         0.000 recompensa
+            A|recifesup         5           30 -3221.627 -3497.512 -2985.398 -3056.711 -3285.319 -2902.078       264.738 recompensa
+            C|recifesup         5           30  3219.773  3161.545  3264.201  3241.158  3191.761  3268.790        61.605 recompensa
+                  A|rio         5           30 -3381.360 -3705.418 -3132.383 -3297.158 -3638.134 -3103.472       322.132 recompensa
+                  C|rio         5           30  3017.627  2789.282  3226.948  3119.816  2783.999  3239.844       277.110 recompensa
+             sequencial         1           30  2661.000  2648.398  2672.867  2661.000  2648.375  2675.250         0.000 recompensa
+     sequencial_clinico         1           30  3263.400  3249.732  3277.067  3265.625  3250.750  3278.625         0.000 recompensa
+sequencial_confia_outro         1           30  3263.400  3249.732  3277.067  3265.625  3250.750  3278.625         0.000 recompensa
+               testonce         1           30 -3940.600 -4054.812 -3829.267 -3908.875 -4043.762 -3796.372         0.000 recompensa
+              testtwice         1           30  2330.933  2325.067  2336.800  2332.125  2326.625  2339.000         0.000 recompensa
+               clinical         1           30     0.489     0.481     0.496     0.491     0.482     0.497         0.000   acuracia
+            A|recifesup         5           30     0.475     0.458     0.490     0.485     0.471     0.495         0.016   acuracia
+            C|recifesup         5           30     0.997     0.992     1.000     0.999     0.996     1.000         0.005   acuracia
+                  A|rio         5           30     0.478     0.463     0.492     0.481     0.467     0.491         0.015   acuracia
+                  C|rio         5           30     0.984     0.968     0.997     0.991     0.969     0.999         0.018   acuracia
+             sequencial         1           30     1.000     0.999     1.000     1.000     0.999     1.000         0.000   acuracia
+     sequencial_clinico         1           30     1.000     0.999     1.000     1.000     0.999     1.000         0.000   acuracia
+sequencial_confia_outro         1           30     1.000     0.999     1.000     1.000     0.999     1.000         0.000   acuracia
+               testonce         1           30     0.489     0.481     0.496     0.491     0.482     0.497         0.000   acuracia
+              testtwice         1           30     1.000     0.999     1.000     1.000     0.999     1.000         0.000   acuracia
+               clinical         1           30     0.000     0.000     0.000     0.000     0.000     0.000         0.000     exames
+            A|recifesup         5           30     3.160     0.000    13.267     0.000     0.000     0.000         7.066     exames
+            C|recifesup         5           30   709.153   700.273   717.254   709.632   701.934   717.579         9.618     exames
+                  A|rio         5           30    84.260    18.272   158.094    55.539     2.368   167.080        88.654     exames
+                  C|rio         5           30   700.427   677.480   716.874   704.763   682.644   716.763        24.797     exames
+             sequencial         1           30   858.900   856.300   861.467   858.812   856.000   861.625         0.000     exames
+     sequencial_clinico         1           30   710.133   706.867   713.500   709.188   705.812   713.250         0.000     exames
+sequencial_confia_outro         1           30   710.133   706.867   713.500   709.188   705.812   713.250         0.000     exames
+               testonce         1           30   470.000   470.000   470.000   470.000   470.000   470.000         0.000     exames
+              testtwice         1           30   939.767   939.600   939.900   940.000   939.688   940.000         0.000     exames
+                      x                  y  diferenca    dif_lo    dif_hi  p_x_melhor  p_lo  p_hi    metrica
+            C|recifesup sequencial_clinico    -43.627  -102.240    -2.360       0.317 0.127 0.480 recompensa
+                  C|rio sequencial_clinico   -245.773  -477.493   -35.798       0.073 0.000 0.170 recompensa
+            C|recifesup        A|recifesup   6441.400  6202.947  6723.122       1.000 1.000 1.000 recompensa
+                  C|rio              A|rio   6398.987  6047.674  6777.935       1.000 1.000 1.000 recompensa
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500 recompensa
+            C|recifesup           testonce   7160.373  7044.811  7275.334       1.000 1.000 1.000 recompensa
+               testonce sequencial_clinico  -7204.000 -7305.000 -7106.000       0.000 0.000 0.000 recompensa
+            C|recifesup sequencial_clinico     -0.003    -0.007    -0.000       0.393 0.247 0.487   acuracia
+                  C|rio sequencial_clinico     -0.016    -0.032    -0.002       0.170 0.007 0.360   acuracia
+            C|recifesup        A|recifesup      0.522     0.506     0.540       1.000 1.000 1.000   acuracia
+                  C|rio              A|rio      0.506     0.484     0.527       1.000 1.000 1.000   acuracia
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500   acuracia
+            C|recifesup           testonce      0.508     0.500     0.517       1.000 1.000 1.000   acuracia
+               testonce sequencial_clinico     -0.511    -0.518    -0.504       0.000 0.000 0.000   acuracia
+            C|recifesup sequencial_clinico     -0.980    -9.013     6.653       0.477 0.223 0.747     exames
+                  C|rio sequencial_clinico     -9.707   -32.427     6.140       0.393 0.077 0.710     exames
+            C|recifesup        A|recifesup    705.993   694.040   715.507       1.000 1.000 1.000     exames
+                  C|rio              A|rio    616.167   540.294   684.301       1.000 1.000 1.000     exames
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500     exames
+            C|recifesup           testonce    239.153   230.273   247.254       1.000 1.000 1.000     exames
+               testonce sequencial_clinico   -240.133  -243.500  -236.867       0.000 0.000 0.000     exames
+                         acerto_investigados  acerto_nao_investigados  testados_rotulo_dengue  testados_rotulo_chik  acerto_dengue  n_dengue  acerto_chik   n_chik  acerto_outro  n_outro
+braco                                                                                                                                                                                    
+A|recifesup                            0.322                    0.476                   0.009                 0.003          0.932    80.867        0.994  148.767         0.000  240.367
+A|rio                                  0.254                    0.530                   0.288                 0.036          0.880    80.867        0.995  148.767         0.024  240.367
+C|recifesup                            0.999                    0.518                   0.992                 0.999          1.000    80.867        1.000  148.767         0.994  240.367
+C|rio                                  0.999                    0.559                   0.950                 0.995          1.000    80.867        1.000  148.767         0.968  240.367
+clinical                                 NaN                    0.489                   0.000                 0.000          1.000    80.867        1.000  148.767         0.000  240.367
+sequencial                             1.000                      NaN                   1.000                 1.000          1.000    80.867        1.000  148.767         0.999  240.367
+sequencial_clinico                     1.000                      NaN                   1.000                 1.000          1.000    80.867        1.000  148.767         0.999  240.367
+sequencial_confia_outro                1.000                      NaN                   1.000                 1.000          1.000    80.867        1.000  148.767         0.999  240.367
+testonce                               0.489                      NaN                   1.000                 1.000          1.000    80.867        1.000  148.767         0.000  240.367
+testtwice                              1.000                      NaN                   1.000                 1.000          1.000    80.867        1.000  148.767         0.999  240.367
+
+=== Recife 2021 ===
+                  braco  n_treino  n_episodios     media  media_lo  media_hi       iqm    iqm_lo    iqm_hi  desvio_seeds    metrica
+               clinical         1           30  -294.800  -308.933  -282.000  -290.500  -301.750  -279.000         0.000 recompensa
+            A|recifesup         5           30 -1727.200 -2260.404 -1314.193 -1485.395 -2080.639 -1258.680       595.905 recompensa
+            C|recifesup         5           30  3351.027  3225.596  3432.521  3393.395  3249.289  3442.421       134.436 recompensa
+                  A|rio         5           30 -1591.373 -1749.098 -1429.479 -1536.263 -1680.291 -1398.340       129.719 recompensa
+                  C|rio         5           30  3097.547  2875.860  3301.480  3154.289  2864.813  3367.212       263.206 recompensa
+             sequencial         1           30  2651.667  2637.533  2665.867  2655.000  2633.375  2674.128         0.000 recompensa
+     sequencial_clinico         1           30  3447.600  3434.000  3460.667  3451.625  3436.622  3464.375         0.000 recompensa
+sequencial_confia_outro         1           30  3447.600  3434.000  3460.667  3451.625  3436.622  3464.375         0.000 recompensa
+               testonce         1           30 -2270.800 -2390.933 -2162.000 -2234.250 -2329.875 -2136.500         0.000 recompensa
+              testtwice         1           30  2291.333  2278.867  2303.800  2292.250  2274.375  2307.375         0.000 recompensa
+               clinical         1           30     0.593     0.586     0.600     0.595     0.589     0.602         0.000   acuracia
+            A|recifesup         5           30     0.569     0.536     0.594     0.584     0.547     0.598         0.037   acuracia
+            C|recifesup         5           30     0.993     0.983     0.999     0.998     0.985     1.000         0.011   acuracia
+                  A|rio         5           30     0.588     0.577     0.598     0.591     0.581     0.599         0.009   acuracia
+                  C|rio         5           30     0.975     0.956     0.990     0.979     0.955     0.997         0.022   acuracia
+             sequencial         1           30     1.000     1.000     1.000     1.000     1.000     1.000         0.000   acuracia
+     sequencial_clinico         1           30     1.000     1.000     1.000     1.000     1.000     1.000         0.000   acuracia
+sequencial_confia_outro         1           30     1.000     1.000     1.000     1.000     1.000     1.000         0.000   acuracia
+               testonce         1           30     0.593     0.586     0.600     0.595     0.589     0.602         0.000   acuracia
+              testtwice         1           30     1.000     1.000     1.000     1.000     1.000     1.000         0.000   acuracia
+               clinical         1           30     0.000     0.000     0.000     0.000     0.000     0.000         0.000     exames
+            A|recifesup         5           30     6.093     0.000    19.240     0.000     0.000     5.474        13.551     exames
+            C|recifesup         5           30   654.640   639.140   667.947   656.500   639.526   667.856        17.960     exames
+                  A|rio         5           30    72.207    10.486   144.967    36.421     1.868   136.476        83.675     exames
+                  C|rio         5           30   632.893   602.466   661.853   634.803   599.250   667.816        37.778     exames
+             sequencial         1           30   851.567   848.633   854.533   851.500   848.500   854.125         0.000     exames
+     sequencial_clinico         1           30   661.200   658.000   664.733   660.125   657.250   662.938         0.000     exames
+sequencial_confia_outro         1           30   661.200   658.000   664.733   660.125   657.250   662.938         0.000     exames
+               testonce         1           30   470.000   470.000   470.000   470.000   470.000   470.000         0.000     exames
+              testtwice         1           30   940.000   940.000   940.000   940.000   940.000   940.000         0.000     exames
+                      x                  y  diferenca    dif_lo    dif_hi  p_x_melhor  p_lo  p_hi    metrica
+            C|recifesup sequencial_clinico    -96.573  -221.242   -17.040       0.240 0.060 0.427 recompensa
+                  C|rio sequencial_clinico   -350.053  -572.729  -147.377       0.003 0.000 0.020 recompensa
+            C|recifesup        A|recifesup   5078.227  4655.860  5608.991       1.000 1.000 1.000 recompensa
+                  C|rio              A|rio   4688.920  4419.280  4948.576       1.000 1.000 1.000 recompensa
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500 recompensa
+            C|recifesup           testonce   5621.827  5471.944  5766.352       1.000 1.000 1.000 recompensa
+               testonce sequencial_clinico  -5718.400 -5827.605 -5620.932       0.000 0.000 0.000 recompensa
+            C|recifesup sequencial_clinico     -0.007    -0.017    -0.001       0.260 0.110 0.400   acuracia
+                  C|rio sequencial_clinico     -0.025    -0.044    -0.010       0.127 0.000 0.320   acuracia
+            C|recifesup        A|recifesup      0.424     0.397     0.458       1.000 1.000 1.000   acuracia
+                  C|rio              A|rio      0.387     0.365     0.407       1.000 1.000 1.000   acuracia
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500   acuracia
+            C|recifesup           testonce      0.400     0.388     0.411       1.000 1.000 1.000   acuracia
+               testonce sequencial_clinico     -0.407    -0.414    -0.400       0.000 0.000 0.000   acuracia
+            C|recifesup sequencial_clinico     -6.560   -22.027     6.320       0.337 0.067 0.657     exames
+                  C|rio sequencial_clinico    -28.307   -58.314     0.347       0.363 0.000 0.760     exames
+            C|recifesup        A|recifesup    648.547   629.333   664.954       1.000 1.000 1.000     exames
+                  C|rio              A|rio    560.687   481.213   628.787       1.000 1.000 1.000     exames
+sequencial_confia_outro sequencial_clinico      0.000     0.000     0.000       0.500 0.500 0.500     exames
+            C|recifesup           testonce    184.640   169.140   197.947       1.000 1.000 1.000     exames
+               testonce sequencial_clinico   -191.200  -194.733  -188.000       0.000 0.000 0.000     exames
+                         acerto_investigados  acerto_nao_investigados  testados_rotulo_dengue  testados_rotulo_chik  acerto_dengue  n_dengue  acerto_chik   n_chik  acerto_outro  n_outro
+braco                                                                                                                                                                                    
+A|recifesup                            0.441                    0.571                   0.025                 0.002          0.876    88.433        0.998  190.367         0.000    191.2
+A|rio                                  0.459                    0.617                   0.264                 0.055          0.923    88.433        1.000  190.367         0.021    191.2
+C|recifesup                            1.000                    0.507                   0.977                 0.994          1.000    88.433        1.000  190.367         0.983    191.2
+C|rio                                  1.000                    0.516                   0.918                 0.970          1.000    88.433        1.000  190.367         0.937    191.2
+clinical                                 NaN                    0.593                   0.000                 0.000          1.000    88.433        1.000  190.367         0.000    191.2
+sequencial                             1.000                      NaN                   1.000                 1.000          1.000    88.433        1.000  190.367         1.000    191.2
+sequencial_clinico                     1.000                      NaN                   1.000                 1.000          1.000    88.433        1.000  190.367         1.000    191.2
+sequencial_confia_outro                1.000                      NaN                   1.000                 1.000          1.000    88.433        1.000  190.367         1.000    191.2
+testonce                               0.593                      NaN                   1.000                 1.000          1.000    88.433        1.000  190.367         0.000    191.2
+testtwice                              1.000                      NaN                   1.000                 1.000          1.000    88.433        1.000  190.367         1.000    191.2

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Learning whom to test: code, aggregated data and trained policies"
+type: software
+authors:
+  - family-names: "Rodrigues Castro Segundo"
+    given-names: "Zuilho"
+    affiliation: "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"
+  - family-names: "Ferreira de Almeida"
+    given-names: "Iasmim"
+    affiliation: "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"
+  - family-names: "Codeço Coelho"
+    given-names: "Flávio"
+    affiliation: "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/ZuilhoSe/learning-whom-to-test"
+keywords:
+  - reinforcement learning
+  - credit assignment
+  - dengue
+  - chikungunya
+  - laboratory testing
+  - epidemiological surveillance

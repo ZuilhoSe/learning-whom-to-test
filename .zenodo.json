@@ -1,0 +1,13 @@
+{
+  "title": "Learning whom to test: code, aggregated data and trained policies",
+  "upload_type": "software",
+  "description": "Code, aggregated data, trained policies and results for the article 'Learning whom to test: reinforcement learning with patient-specific credit assignment for arbovirus surveillance'. PPO agents allocate RT-PCR tests to suspected dengue and chikungunya cases in simulated outbreaks grounded in notifications from Rio de Janeiro and Recife, Brazil, comparing standard and per-case credit assignment. No individual patient records are included: Rio de Janeiro notifications are provided only as counts in 500-m cells and kriged surfaces.",
+  "creators": [
+    {"name": "Rodrigues Castro Segundo, Zuilho", "affiliation": "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"},
+    {"name": "Ferreira de Almeida, Iasmim", "affiliation": "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"},
+    {"name": "Codeço Coelho, Flávio", "affiliation": "School of Applied Mathematics (FGV EMAp), Fundação Getulio Vargas"}
+  ],
+  "license": "MIT",
+  "keywords": ["reinforcement learning", "credit assignment", "dengue", "chikungunya", "laboratory testing", "epidemiological surveillance"],
+  "notes": "Funded by the Wellcome Trust (grant 226088/Z/22/Z) through the Mosqlimate project. Data and results are CC BY 4.0; Recife-derived files are ODbL (Recife Open Data Portal)."
+}
